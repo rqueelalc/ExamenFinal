@@ -1,0 +1,12 @@
+# Credenciales
+.env
+
+# Registros
+*.log
+
+# Carpetas de salida
+build/
+dist/
+
+# Archivos del sistema
+.DS_Store
